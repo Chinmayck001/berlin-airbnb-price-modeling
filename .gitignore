@@ -1,0 +1,13 @@
+# Data (download separately from Inside Airbnb)
+*.csv
+*.csv.gz
+
+# Local scratch & unuploaded notebooks
+00_scratchpad*.ipynb
+03_listing_only_check.ipynb
+
+# Saved models & Python/Jupyter files
+*.joblib
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
