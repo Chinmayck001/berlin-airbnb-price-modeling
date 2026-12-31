@@ -13,7 +13,7 @@ Exploratory analysis and nightly price prediction for Berlin Airbnb listings (12
 
 ## Data setup
 
-Data: Inside Airbnb, https://insideairbnb.com/get-the-data/ (CC BY 4.0). Code is MIT licensed.
+Data: Inside Airbnb, https://insideairbnb.com/get-the-data/ (CC BY 4.0).
 
 The raw `listings.csv.gz` file is not in GitHub. To run it yourself:
 
